@@ -1,0 +1,7 @@
+name: video-edit
+title: Video Edit
+description: Turn raw 9:16 talking-head clips into a finished, premium Instagram Reel with Muse. Use when the user uploads talking-head clips and asks to edit them, cut them into a Reel, pick the best takes, remove dead air, add captions, motion graphics, background cutout words behind the head, or apply the bold, cool girl, or cool dude look. Covers ingest, word-level transcription, take selection, assembly, background cutout, animated inserts with Muse subagents, HyperFrames rendering, frame-by-frame cut QA, and in-chat MP4 delivery.
+category: Creation
+include_in_prompt: false
+source: https://github.com/tenfoldmarc/video-edit-skill
+adapted_for: Muse AI
